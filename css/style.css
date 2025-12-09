@@ -162,6 +162,7 @@ img{
     line-height: 2;
 }
 
+
 /*フッター*/
 .page-footer{
     background-image: url(../images/cover-home-s.webp);
@@ -259,6 +260,21 @@ img{
         line-height: 1;
         margin-bottom: 1rem;
     }
+    /*MENU*/
+    .cover-menu{
+    background-image: url(../images/cover-menu-l.webp);
+    }
+    .grid{
+        gap: 3rem 2rem;
+        grid-template-columns:repeat(3,1fr);
+    }
+    .item img{
+        margin-bottom: .5rem;
+    }
+    .item p{
+        font-size: 1rem;
+    }
+
 
 
     /*フッター*/
@@ -286,4 +302,30 @@ img{
 }
 .side-menu a:hover{
     color: #0bd;
+}
+/*menu*/
+.cover-menu{
+background-image: url(../images/cover-menu-s.webp);
+}
+.grid{
+    display: grid;
+    gap: 2rem 1.5rem;
+    grid-template-columns: repeat(2,1fr);
+    text-align: center;
+}
+.item img{
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 16px;
+}
+.item p{
+    font-size: .875rem;
+}
+.item-big{
+    grid-column: 1/3;
+    grid-row: 1/3;
+}
+.item-big img{
+    height: 94.5%;
+    width: 100%;
 }
